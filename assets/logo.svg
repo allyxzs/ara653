@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img">
+  <rect x="18" y="52" width="204" height="150" rx="26" fill="#46586a" stroke="#22303c" stroke-width="7"/>
+  <path d="M18 84 H222" stroke="#c9a86a" stroke-width="5" stroke-dasharray="9 7"/>
+  <rect x="48" y="104" width="52" height="58" rx="12" fill="#fdfbf5" stroke="#22303c" stroke-width="5"/>
+  <rect x="62" y="86" width="8" height="24" fill="#9aa0a6"/><rect x="80" y="86" width="8" height="24" fill="#9aa0a6"/>
+  <rect x="140" y="104" width="52" height="58" rx="12" fill="#fdfbf5" stroke="#22303c" stroke-width="5"/>
+  <circle cx="158" cy="94" r="6" fill="#9aa0a6"/><circle cx="176" cy="94" r="6" fill="#9aa0a6"/>
+  <path d="M48 133 H100 M140 133 H192" stroke="#a33b2e" stroke-width="8" opacity="0.75"/>
+  <text x="74" y="150" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#26303a">JSON</text>
+  <text x="166" y="150" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#26303a">CSV</text>
+  <text x="120" y="228" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#26303a">ARA 653</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="374" viewBox="0 0 760 374" role="img">
+<rect width="760" height="374" fill="#f7f2e7"/>
+<text x="32" y="40" font-family="Georgia, serif" font-size="24" fill="#26303a">ARA 653 · lote da demonstração (destino CSV)</text>
+<text x="32" y="64" font-family="monospace" font-size="13" fill="#5a5648">3/4 convertidos · 9 linhas · 3 avisos de perda</text>
+<text x="188" y="110" text-anchor="end" font-family="monospace" font-size="13" fill="#26303a">produtos.json</text>
+<rect x="200" y="96" width="400" height="14" rx="3" fill="#8a7a55"/>
+<text x="608" y="108" font-family="monospace" font-size="12" fill="#5a5648">entra 238 B</text>
+<rect x="200" y="116" width="200" height="14" rx="3" fill="#2e6f8e"/>
+<text x="408" y="128" font-family="monospace" font-size="12" fill="#5a5648">sai 119 B (json → csv)</text>
+<text x="188" y="162" text-anchor="end" font-family="monospace" font-size="13" fill="#26303a">pedidos.csv</text>
+<rect x="200" y="148" width="187" height="14" rx="3" fill="#8a7a55"/>
+<text x="395" y="160" font-family="monospace" font-size="12" fill="#5a5648">entra 111 B</text>
+<rect x="200" y="168" width="187" height="14" rx="3" fill="#2e6f8e"/>
+<text x="395" y="180" font-family="monospace" font-size="12" fill="#5a5648">sai 111 B (csv → csv)</text>
+<text x="188" y="214" text-anchor="end" font-family="monospace" font-size="13" fill="#26303a">equipe.yaml</text>
+<rect x="200" y="200" width="178" height="14" rx="3" fill="#8a7a55"/>
+<text x="386" y="212" font-family="monospace" font-size="12" fill="#5a5648">entra 106 B</text>
+<rect x="200" y="220" width="118" height="14" rx="3" fill="#2e6f8e"/>
+<text x="326" y="232" font-family="monospace" font-size="12" fill="#5a5648">sai 70 B (yaml → csv)</text>
+<text x="188" y="266" text-anchor="end" font-family="monospace" font-size="13" fill="#26303a">quebrado.json</text>
+<rect x="200" y="252" width="32" height="14" rx="3" fill="#8a7a55"/>
+<text x="240" y="264" font-family="monospace" font-size="12" fill="#5a5648">entra 19 B</text>
+<text x="200" y="284" font-family="monospace" font-size="12" fill="#a31621">falhou: JSON inválido</text>
+<text x="32" y="334" font-family="monospace" font-size="13" fill="#5a5648">arquivos fictícios fixos · conversão 100% local · offline</text>
+</svg>
