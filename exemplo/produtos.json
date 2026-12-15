@@ -1,0 +1,5 @@
+[
+  {"sku": "CAM-01", "nome": "Camiseta, básica", "preco": 59.9, "estoque": 120},
+  {"sku": "CAL-02", "nome": "Calça jeans", "preco": 189.9, "estoque": 45},
+  {"sku": "TEN-03", "nome": "Tênis corrida", "preco": 349.9, "estoque": 30}
+]

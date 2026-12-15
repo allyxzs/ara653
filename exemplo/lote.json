@@ -1,0 +1,7 @@
+{
+  "arquivos": [
+    {"caminho": "exemplo/produtos.json"},
+    {"caminho": "exemplo/pedidos.csv"},
+    {"caminho": "exemplo/equipe.yaml"}
+  ]
+}
